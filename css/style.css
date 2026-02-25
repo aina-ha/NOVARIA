@@ -6,6 +6,34 @@
   /* Body colors */
   --body-bg: #ffffff;       /* light mode par défaut */
   --body-text: #111111;
+  /* Typography variables (override in page-specific files if needed) */
+  --font-title: 'Fractul', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Aktiv Grotesk', 'Inter', 'DM Sans', Arial, sans-serif;
+  /* Hero title sizing (modifiable) */
+  --hero-title-size: clamp(1.8rem, 4vw, 3rem);
+  --hero-title-line-height: 1.12;
+  --hero-title-max-width: 900px;
+}
+
+/* Local font-face declarations: place your font files in assets/fonts/
+   - Fractul: assets/fonts/fractul.woff2 / fractul.woff
+   - Aktiv Grotesk: assets/fonts/aktiv-grotesk.woff2 / aktiv-grotesk.woff
+   If font files are not present, browsers will fall back to system fonts above. */
+@font-face {
+  font-family: 'Fractul';
+  src: url('../assets/fonts/fractul.woff2') format('woff2'),
+       url('../assets/fonts/fractul.woff') format('woff');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Aktiv Grotesk';
+  src: url('../assets/fonts/aktiv-grotesk.woff2') format('woff2'),
+       url('../assets/fonts/aktiv-grotesk.woff') format('woff');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* ================= RESET ================= */
@@ -16,11 +44,17 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   padding-top: 70px; /* espace pour header fixe */
   background-color: var(--body-bg);
   color: var(--body-text);
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Headings should use the brand display font (titles) */
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--font-title);
+  margin: 0;
 }
 
 /* ================= HEADER ================= */
@@ -113,6 +147,25 @@ body {
   transition: all 0.3s ease;
 }
 
+.theme-toggle i {
+  font-size: 20px;
+  color: var(--white);
+  transition: color 0.25s ease, transform 0.15s ease;
+  /* Font Awesome rendering specifics */
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900; /* solid */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Force specific icon colors and add interaction effect */
+#icon-sun { color: var(--white) !important; }
+#icon-moon { color: var(--white) !important; }
+.theme-toggle:active i { transform: scale(0.92) rotate(10deg); }
+.theme-toggle[aria-pressed="true"] i { transform: rotate(8deg) scale(1.02); }
+
 /* MENU MOBILE */
 .menu-toggle {
   display: none;
@@ -197,4 +250,22 @@ body {
 body.dark-mode {
   --body-bg: #111111;   /* fond sombre du body */
   --body-text: #ffffff; /* texte principal blanc */
+}
+
+/* Global fade-in helper
+   Usage: add `class="fade-in"` to elements; when visible, `.visible` is added.
+*/
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .7s cubic-bezier(.23,1,.32,1), transform .7s cubic-bezier(.23,1,.32,1);
+  will-change: opacity, transform;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in, .fade-in.visible { transition: none; transform: none; opacity: 1; }
 }
