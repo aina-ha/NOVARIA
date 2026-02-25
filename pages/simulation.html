@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulation - ITUniversity</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/simulation.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <img src="assets/icons/logo.png" alt="ITU Logo">
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="#">Licence</a>
+      <a href="#">Master</a>
+      <a href="#">Campus Life</a>
+      <a href="simulation.html" aria-current="page">Simulation</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right-actions">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Basculer le thème">
+        <i id="icon-sun" class="fa-solid fa-sun" aria-hidden="true"></i>
+        <i id="icon-moon" class="fa-solid fa-moon" aria-hidden="true" style="display:none;"></i>
+      </button>
+      <div class="menu-toggle" aria-label="Menu mobile" role="button" tabindex="0">☰</div>
+    </div>
+  </div>
+</header>
+
+<section class="hero hero-sim reveal">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / Simulation
+    </div>
+
+    <div class="sim-hero-tag">Simulateur</div>
+    <h1>Simulateur de parcours</h1>
+    <p>Répondez à 4 questions et obtenez une recommandation de filière.</p>
+
+    <div class="hero-metrics">
+      <span class="metric"><i class="fa-solid fa-list-check"></i> 4 questions</span>
+      <span class="metric"><i class="fa-solid fa-clock"></i> ~1 minute</span>
+      <span class="metric"><i class="fa-solid fa-sparkles"></i> Résultat instantané</span>
+    </div>
+  </div>
+</section>
+
+<main class="main-content simx">
+
+  <section class="sim-status reveal">
+    <div class="status-card">
+      <div class="status-left">
+        <div class="status-icon"><i class="fa-solid fa-route"></i></div>
+        <div class="status-text">
+          <div class="status-title">Progression</div>
+          <div class="status-sub" id="progressLabel">Question 1 sur 4</div>
+        </div>
+      </div>
+
+      <div class="status-right">
+        <div class="status-count"><span id="stepNow">1</span>/<span id="stepTotal">4</span></div>
+        <div class="status-bar" aria-hidden="true">
+          <div class="status-fill" id="progressFill" style="width:25%"></div>
+        </div>
+      </div>
+
+      <div class="status-steps" aria-label="Navigation des questions">
+        <button class="sstep active" type="button" data-go="0" aria-current="step">1</button>
+        <button class="sstep" type="button" data-go="1">2</button>
+        <button class="sstep" type="button" data-go="2">3</button>
+        <button class="sstep" type="button" data-go="3">4</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sim-layout reveal">
+
+    <!-- QCM -->
+    <div class="qcm" role="region" aria-label="Questionnaire">
+      <div class="qcm-head">
+        <span class="qcm-badge"><i class="fa-solid fa-pen-to-square"></i> Questionnaire</span>
+        <h2 id="qTitle">Centre d’intérêt</h2>
+        <p id="qDesc">Choisissez ce qui vous correspond le plus.</p>
+
+        <div class="qcm-head-tools">
+          <label class="autoswitch autoswitch-top">
+            <input id="autoNext" type="checkbox" checked>
+            <span class="aslider"></span>
+            <span class="alabel">Auto-suivant</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="qcm-body">
+        <div class="slides">
+
+          <!-- Q1 -->
+          <article class="slide active" data-step="0">
+            <div class="question">
+              <span class="qchip"><i class="fa-solid fa-circle-question"></i> Question 1</span>
+              <h3>Qu’est-ce qui vous attire le plus ?</h3>
+            </div>
+
+            <div class="answers list">
+              <button class="ans" type="button" data-q="q1" data-a="dev">
+                <span class="aico"><i class="fa-solid fa-code"></i></span>
+                <span class="atext"><strong>Programmation</strong><small>Créer des applications</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q1" data-a="design">
+                <span class="aico"><i class="fa-solid fa-palette"></i></span>
+                <span class="atext"><strong>Design & UI</strong><small>Interfaces, web, créativité</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q1" data-a="net">
+                <span class="aico"><i class="fa-solid fa-network-wired"></i></span>
+                <span class="atext"><strong>Réseaux & Données</strong><small>Systèmes et bases de données</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q1" data-a="marketing">
+                <span class="aico"><i class="fa-solid fa-bullhorn"></i></span>
+                <span class="atext"><strong>Marketing digital</strong><small>Contenu, communication, stratégie</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Q2 -->
+          <article class="slide" data-step="1">
+            <div class="question">
+              <span class="qchip"><i class="fa-solid fa-circle-question"></i> Question 2</span>
+              <h3>Dans un projet, vous vous voyez plutôt…</h3>
+            </div>
+
+            <div class="answers list">
+              <button class="ans" type="button" data-q="q2" data-a="logic">
+                <span class="aico"><i class="fa-solid fa-gears"></i></span>
+                <span class="atext"><strong>Technique</strong><small>Logique, code, performance</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q2" data-a="creative">
+                <span class="aico"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="atext"><strong>Créatif</strong><small>Design, idée, présentation</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q2" data-a="data">
+                <span class="aico"><i class="fa-solid fa-database"></i></span>
+                <span class="atext"><strong>Data / Structure</strong><small>Organisation et rigueur</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q2" data-a="people">
+                <span class="aico"><i class="fa-solid fa-comments"></i></span>
+                <span class="atext"><strong>Communication</strong><small>Contenu, message, influence</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Q3 -->
+          <article class="slide" data-step="2">
+            <div class="question">
+              <span class="qchip"><i class="fa-solid fa-circle-question"></i> Question 3</span>
+              <h3>Quel type de tâche vous motive le plus ?</h3>
+            </div>
+
+            <div class="answers list">
+              <button class="ans" type="button" data-q="q3" data-a="build">
+                <span class="aico"><i class="fa-solid fa-laptop-code"></i></span>
+                <span class="atext"><strong>Construire une application</strong><small>Web / mobile</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q3" data-a="ux">
+                <span class="aico"><i class="fa-solid fa-pen-nib"></i></span>
+                <span class="atext"><strong>Concevoir une interface</strong><small>UI, web, identité</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q3" data-a="infra">
+                <span class="aico"><i class="fa-solid fa-server"></i></span>
+                <span class="atext"><strong>Systèmes & données</strong><small>Réseaux, BDD</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q3" data-a="content">
+                <span class="aico"><i class="fa-solid fa-chart-line"></i></span>
+                <span class="atext"><strong>Contenu & stratégie</strong><small>Marketing digital</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Q4 -->
+          <article class="slide" data-step="3">
+            <div class="question">
+              <span class="qchip"><i class="fa-solid fa-circle-question"></i> Question 4</span>
+              <h3>Votre objectif après la formation ?</h3>
+            </div>
+
+            <div class="answers list">
+              <button class="ans" type="button" data-q="q4" data-a="job">
+                <span class="aico"><i class="fa-solid fa-briefcase"></i></span>
+                <span class="atext"><strong>Être opérationnel</strong><small>Pratique, projets</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q4" data-a="study">
+                <span class="aico"><i class="fa-solid fa-user-graduate"></i></span>
+                <span class="atext"><strong>Poursuivre en Master</strong><small>Approfondir</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q4" data-a="both">
+                <span class="aico"><i class="fa-solid fa-arrows-split-up-and-left"></i></span>
+                <span class="atext"><strong>Les deux</strong><small>Travail + études</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+
+              <button class="ans" type="button" data-q="q4" data-a="unsure">
+                <span class="aico"><i class="fa-solid fa-circle-info"></i></span>
+                <span class="atext"><strong>Je ne sais pas</strong><small>Je découvre</small></span>
+                <span class="atrail"><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="qcm-actions">
+          <button class="btnx ghost" id="btnBack" type="button" disabled>
+            <i class="fa-solid fa-arrow-left"></i> Précédent
+          </button>
+          <button class="btnx primary" id="btnNext" type="button" disabled>
+            Suivant <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="qcm-foot">
+          <div class="tip"><i class="fa-solid fa-circle-check"></i> Cliquez sur une réponse pour continuer.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <aside class="result" aria-label="Résultat">
+      <div class="result-head">
+        <div class="rtitle">
+          <span class="ricon"><i class="fa-solid fa-bullseye"></i></span>
+          <div>
+            <h2>Résultat</h2>
+            <p>Recommandation selon vos réponses</p>
+          </div>
+        </div>
+
+        <button class="icon-btn" id="btnRestart" type="button" title="Recommencer">
+          <i class="fa-solid fa-rotate"></i>
+        </button>
+      </div>
+
+      <div class="result-card">
+        <div class="empty" id="resultEmpty">
+          <div class="empty-ico"><i class="fa-solid fa-clipboard-question"></i></div>
+          <h3>Commencez le QCM</h3>
+          <p>Votre recommandation apparaîtra ici.</p>
+        </div>
+
+        <div class="content" id="resultContent" hidden>
+          <div class="result-top">
+            <span class="badge" id="resultBadge">Parcours recommandé</span>
+            <span class="score-pill" id="resultScore">Match: —</span>
+          </div>
+
+          <h3 id="resultTitle">—</h3>
+          <p id="resultWhy">—</p>
+
+          <div class="result-block">
+            <div class="block-title"><i class="fa-solid fa-graduation-cap"></i> Parcours</div>
+            <div class="tags" id="resultTags"></div>
+          </div>
+
+          <div class="result-block">
+            <div class="block-title"><i class="fa-solid fa-user-graduate"></i> Master (si applicable)</div>
+            <p class="mini-text" id="resultMaster">—</p>
+          </div>
+
+          <div class="note">
+            <i class="fa-solid fa-circle-info"></i>
+            Simulation indicative : contactez ITU pour confirmer votre choix.
+          </div>
+
+          <div class="result-actions">
+            <a class="btnx primary" href="page2.html">Comment s’inscrire ?</a>
+            <a class="btnx ghost" href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="assets/icons/logo.png" alt="ITU Logo">
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="#">Map & Directions</a>
+    <a href="contact.html">Contact Info</a>
+    <a href="about.html">About ITU</a>
+  </div>
+  <p class="copyright">Copyright 2025-Novaria</p>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  const toggleMenu = () => nav.classList.toggle('active');
+  toggle.addEventListener('click', toggleMenu);
+  toggle.addEventListener('keydown', (e) => { if (e.key === 'Enter') toggleMenu(); });
+
+  // Theme toggle
+  const themeToggle = document.getElementById('theme-toggle');
+  const body = document.body;
+  const iconSun = document.getElementById('icon-sun');
+  const iconMoon = document.getElementById('icon-moon');
+
+  function applyTheme(theme) {
+    if (theme === 'dark') {
+      body.classList.add('dark-mode');
+      iconSun.style.display = 'none';
+      iconMoon.style.display = 'block';
+    } else {
+      body.classList.remove('dark-mode');
+      iconSun.style.display = 'block';
+      iconMoon.style.display = 'none';
+    }
+  }
+
+  const savedTheme = localStorage.getItem('theme');
+  const systemPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(savedTheme || (systemPrefersDark ? 'dark' : 'light'));
+
+  themeToggle.addEventListener('click', () => {
+    const next = body.classList.contains('dark-mode') ? 'light' : 'dark';
+    applyTheme(next);
+    localStorage.setItem('theme', next);
+  });
+
+  // Reveal
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && reveals.length) {
+    const obs = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(r => obs.observe(r));
+  } else {
+    reveals.forEach(r => r.classList.add('visible'));
+  }
+
+  // ---- Simulation logic ----
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const stepBtns = Array.from(document.querySelectorAll('.sstep'));
+  const stepNowEl = document.getElementById('stepNow');
+  const stepTotalEl = document.getElementById('stepTotal');
+  const progressFill = document.getElementById('progressFill');
+  const progressLabel = document.getElementById('progressLabel');
+
+  const btnBack = document.getElementById('btnBack');
+  const btnNext = document.getElementById('btnNext');
+  const btnRestart = document.getElementById('btnRestart');
+  const autoNext = document.getElementById('autoNext');
+
+  const resultEmpty = document.getElementById('resultEmpty');
+  const resultContent = document.getElementById('resultContent');
+  const resultBadge = document.getElementById('resultBadge');
+  const resultTitle = document.getElementById('resultTitle');
+  const resultWhy = document.getElementById('resultWhy');
+  const resultTags = document.getElementById('resultTags');
+  const resultMaster = document.getElementById('resultMaster');
+  const resultScore = document.getElementById('resultScore');
+
+  const qTitle = document.getElementById('qTitle');
+  const qDesc = document.getElementById('qDesc');
+
+  const answers = { q1:null, q2:null, q3:null, q4:null };
+  let step = 0;
+
+  const stepMeta = [
+    { title: "Centre d’intérêt", desc: "Votre préférence principale." },
+    { title: "Rôle en projet", desc: "Votre style de travail." },
+    { title: "Type de tâches", desc: "Ce qui vous motive le plus." },
+    { title: "Objectif", desc: "Votre projet après la formation." }
+  ];
+
+  stepTotalEl.textContent = slides.length;
+
+  function setStep(n) {
+    step = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(s => s.classList.remove('active'));
+    slides[step].classList.add('active');
+
+    stepBtns.forEach(b => b.classList.remove('active'));
+    stepBtns[step].classList.add('active');
+    stepBtns.forEach((b, idx) => b.setAttribute('aria-current', idx === step ? 'step' : 'false'));
+
+    stepNowEl.textContent = String(step + 1);
+
+    const pct = Math.round(((step + 1) / slides.length) * 100);
+    progressFill.style.width = pct + '%';
+    progressLabel.textContent = `Question ${step + 1} sur ${slides.length}`;
+
+    qTitle.textContent = stepMeta[step].title;
+    qDesc.textContent = stepMeta[step].desc;
+
+    btnBack.disabled = step === 0;
+
+    const qKey = slides[step].querySelector('.ans')?.dataset.q;
+    btnNext.disabled = !(qKey && answers[qKey] !== null);
+
+    btnNext.innerHTML = (step === slides.length - 1)
+      ? `Voir résultat`
+      : `Suivant <i class="fa-solid fa-arrow-right"></i>`;
+  }
+
+  function markSelected(q, a) {
+    slides[step].querySelectorAll(`.ans[data-q="${q}"]`).forEach(b => b.classList.remove('selected'));
+    const chosen = slides[step].querySelector(`.ans[data-q="${q}"][data-a="${a}"]`);
+    if (chosen) chosen.classList.add('selected');
+  }
+
+  function computeRecommendation() {
+    const score = { dev:0, webdesign:0, netdb:0, designcom:0, contentmkt:0 };
+
+    if (answers.q1 === 'dev') score.dev += 3;
+    if (answers.q1 === 'design') { score.webdesign += 2; score.designcom += 2; }
+    if (answers.q1 === 'net') score.netdb += 3;
+    if (answers.q1 === 'marketing') score.contentmkt += 3;
+
+    if (answers.q2 === 'logic') { score.dev += 2; score.netdb += 1; }
+    if (answers.q2 === 'creative') { score.webdesign += 2; score.designcom += 2; }
+    if (answers.q2 === 'data') { score.netdb += 2; score.dev += 1; }
+    if (answers.q2 === 'people') { score.contentmkt += 2; score.designcom += 1; }
+
+    if (answers.q3 === 'build') score.dev += 2;
+    if (answers.q3 === 'ux') { score.webdesign += 2; score.designcom += 1; }
+    if (answers.q3 === 'infra') score.netdb += 2;
+    if (answers.q3 === 'content') score.contentmkt += 2;
+
+    if (answers.q4 === 'study') { score.dev += 1; score.netdb += 1; }
+    if (answers.q4 === 'both') { score.dev += 1; score.webdesign += 1; }
+
+    const entries = Object.entries(score).sort((a,b) => b[1]-a[1]);
+    const bestKey = entries[0][0];
+    const bestScore = entries[0][1];
+    const total = Object.values(score).reduce((s,v)=>s+v,0) || 1;
+    const match = Math.round((bestScore / total) * 100);
+
+    const map = {
+      dev: { title:"Développement d’applications", why:"Profil orienté programmation, logique et création d’applications.", tags:["Licence – Développement"], master:"Poursuite possible en Master selon conditions." },
+      webdesign: { title:"Web Intégration & Web designer", why:"Profil orienté UI/UX, web et conception d’interfaces.", tags:["Licence – Web & Design"], master:"Poursuite possible en Master selon conditions." },
+      netdb: { title:"Base de données & Réseaux", why:"Profil orienté systèmes, réseaux et gestion de données.", tags:["Licence – Réseaux & BD"], master:"Poursuite possible en Master selon conditions." },
+      designcom: { title:"Design & Communication Digital", why:"Profil créatif + communication digitale.", tags:["Licence – Design & Com Digital"], master:"Poursuite possible en Master selon conditions." },
+      contentmkt: { title:"Content Management & Digital Marketing", why:"Profil orienté contenu, communication et stratégie digitale.", tags:["Licence – Content & Marketing"], master:"Poursuite possible en Master selon conditions." }
+    };
+
+    return { rec: (map[bestKey] || map.dev), match };
+  }
+
+  function showResult() {
+    const { rec, match } = computeRecommendation();
+    resultEmpty.hidden = true;
+    resultContent.hidden = false;
+
+    resultBadge.textContent = "Parcours recommandé";
+    resultTitle.textContent = rec.title;
+    resultWhy.textContent = rec.why;
+    resultScore.textContent = `Match: ${match}%`;
+
+    resultTags.innerHTML = "";
+    rec.tags.forEach(t => {
+      const span = document.createElement('span');
+      span.className = "tag";
+      span.textContent = t;
+      resultTags.appendChild(span);
+    });
+
+    resultMaster.textContent = rec.master;
+  }
+
+  document.querySelectorAll('.ans').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const q = btn.dataset.q;
+      const a = btn.dataset.a;
+      answers[q] = a;
+      markSelected(q, a);
+      btnNext.disabled = false;
+
+      if (step === slides.length - 1) {
+        showResult();
+        return;
+      }
+      if (autoNext.checked) setTimeout(() => setStep(step + 1), 140);
+    });
+  });
+
+  stepBtns.forEach(b => b.addEventListener('click', () => setStep(parseInt(b.dataset.go, 10))));
+  btnBack.addEventListener('click', () => setStep(step - 1));
+  btnNext.addEventListener('click', () => (step === slides.length - 1 ? showResult() : setStep(step + 1)));
+
+  btnRestart.addEventListener('click', () => {
+    answers.q1 = answers.q2 = answers.q3 = answers.q4 = null;
+    document.querySelectorAll('.ans').forEach(o => o.classList.remove('selected'));
+    resultContent.hidden = true;
+    resultEmpty.hidden = false;
+    setStep(0);
+  });
+
+  setStep(0);
+</script>
+
+</body>
+</html>
