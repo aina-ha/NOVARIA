@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master – IT University</title>
+  <meta name="description" content="Master IT University : MBDS (Université Côte d'Azur – Nice Sophia Antipolis) et BIHAR (ESTIA). Admission, dossier, contenus, calendrier, contact.">
+
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/master.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER (inchangé, même structure que tes pages) -->
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <img src="assets/icons/logo.png" alt="ITU Logo">
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="#">Licence</a>
+      <a href="master.html" class="active" aria-current="page">Master</a>
+      <a href="#">Campus Life</a>
+      <a href="simulation.html">Simulation</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="right-actions">
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Basculer thème">
+        <i id="icon-sun" class="fa-solid fa-sun" aria-hidden="true"></i>
+        <i id="icon-moon" class="fa-solid fa-moon" aria-hidden="true" style="display:none;"></i>
+      </button>
+      <div class="menu-toggle">☰</div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="m-hero">
+    <div class="m-hero-in">
+      <span class="m-tag">Master</span>
+      <h1 class="m-hero-title">Poursuivez en <span>Master</span></h1>
+      <p class="m-hero-sub">
+        IT University propose des parcours Master en partenariat avec des institutions internationales :
+        MBDS (Université Côte d’Azur – Nice Sophia Antipolis) et BIHAR (ESTIA).
+      </p>
+
+      <div class="m-hero-btns">
+        <a class="btn-m-p" href="#programmes">Voir les programmes →</a>
+        <a class="btn-m-g" href="#admission">Admission & dossier</a>
+      </div>
+
+      <div class="m-stats-strip">
+        <div class="m-stat">
+          <strong>2</strong><span>Partenariats</span>
+        </div>
+        <div class="m-stat">
+          <strong>MBDS</strong><span>Master 2</span>
+        </div>
+        <div class="m-stat">
+          <strong>BIHAR</strong><span>IA & Big Data</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMMES -->
+  <section class="m-sec" id="programmes">
+    <div class="m-sec-in">
+
+      <div class="m-sec-head reveal">
+        <span class="m-tag">Programmes</span>
+        <h2 class="m-h2">Deux parcours <em>internationaux</em></h2>
+        <p class="m-lead">
+          Découvrez les deux options Master présentées par IT University.
+        </p>
+      </div>
+
+      <div class="m-grid">
+
+        <!-- MBDS -->
+        <article class="m-card reveal rd1">
+          <div class="m-card-top">
+            <div class="m-ico"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+            <div>
+              <div class="m-pill">Master MBDS Nice</div>
+              <h3 class="m-card-title">Mobiquité, Bases de Données & Intégration de Systèmes</h3>
+            </div>
+          </div>
+
+          <p class="m-card-desc">
+            Formation orientée développement “de bout en bout” (de la base de données au mobile),
+            avec travail en équipe et projets industriels.
+          </p>
+
+          <ul class="m-list">
+            <li>Dates : clôture dépôt en septembre ; rentrée en octobre.</li>
+            <li>Admission : Bac+4 (ou plus) en informatique ou équivalent, sélection sur dossier.</li>
+            <li>Enseignants : Université de Nice + IT University.</li>
+          </ul>
+
+          <div class="m-actions">
+            <a class="btn-m-p" href="https://www.ituniversity-mg.com/page/master-mbds-nice/" target="_blank" rel="noopener">Voir la page officielle →</a>
+            <a class="btn-m-g" href="#contenu-mbds">Voir le contenu</a>
+          </div>
+        </article>
+
+        <!-- BIHAR -->
+        <article class="m-card reveal rd2">
+          <div class="m-card-top">
+            <div class="m-ico"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+            <div>
+              <div class="m-pill">Master BIHAR (ESTIA)</div>
+              <h3 class="m-card-title">Intelligence Artificielle & Big Data</h3>
+            </div>
+          </div>
+
+          <p class="m-card-desc">
+            Master of Science (ESTIA) centré sur l’IA, le Big Data, le Cloud et la cybersécurité,
+            avec modules techniques et compétences transversales.
+          </p>
+
+          <ul class="m-list">
+            <li>IA / NLP, Machine Learning & Deep Learning</li>
+            <li>Distributed Big Data Management, Cloud Programming</li>
+            <li>Cybersecurity & Blockchain, AR/VR, Mobile & Web</li>
+          </ul>
+
+          <div class="m-actions">
+            <a class="btn-m-p" href="https://www.ituniversity-mg.com/page/wp-content/uploads/2021/09/Plaquette_BIHAR_estia_fr.pdf" target="_blank" rel="noopener">Voir la plaquette →</a>
+            <a class="btn-m-g" href="#contact">Poser une question</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENU MBDS (détaillé, sans inventer) -->
+  <section class="m-sec m-blue" id="contenu-mbds">
+    <div class="m-sec-in">
+
+      <div class="m-sec-head reveal">
+        <span class="m-tag">MBDS</span>
+        <h2 class="m-h2" style="color:#fff;">Contenu de la <em>formation</em></h2>
+        <p class="m-lead" style="color:rgba(200,220,255,.78);">
+          Synthèse fidèle des modules affichés sur la page officielle MBDS.
+        </p>
+      </div>
+
+      <div class="m-blue-grid">
+        <div class="m-blue-card reveal rd1">
+          <div class="m-blue-ttl">Bases de données avancées & infostructures</div>
+          <ul class="m-blue-list">
+            <li>Concepts de base & infostructures</li>
+            <li>Bases avancées (OR/OO) & standards (SQL3, ODMG)</li>
+            <li>Administration avancée / optimisation (tuning)</li>
+            <li>Datawarehouse, DataMining, CRM</li>
+          </ul>
+        </div>
+
+        <div class="m-blue-card reveal rd2">
+          <div class="m-blue-ttl">Serveurs d’applications & environnements de dev</div>
+          <ul class="m-blue-list">
+            <li>Serveurs d’applications (incl. mobile) & env. J2EE</li>
+            <li>Java avancé (EJB, JSP, J2EE…), STRUTS, Web 2.0 (Ajax…)</li>
+            <li>XML & services Web (SOAP, UDDI, WSDL)</li>
+            <li>Environnement .NET</li>
+          </ul>
+        </div>
+
+        <div class="m-blue-card reveal rd3">
+          <div class="m-blue-ttl">Systèmes d’information “mobiquitaires”</div>
+          <ul class="m-blue-list">
+            <li>Applications smartphone, tags (QR/NFC), Big Data, RA</li>
+            <li>Réseaux mobiles & haut débit (IPv6, Wimax, Zigbee…)</li>
+            <li>Développement Android & iOS</li>
+            <li>Développement NFC</li>
+          </ul>
+        </div>
+
+        <div class="m-blue-card reveal rd4">
+          <div class="m-blue-ttl">Conception & gestion de projets</div>
+          <ul class="m-blue-list">
+            <li>Conception avancée (UML)</li>
+            <li>ERP & EAI (intégration)</li>
+            <li>Gestion de projets & conception AGILE</li>
+            <li>Année incluant stage en entreprise</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ADMISSION & DOSSIER -->
+  <section class="m-sec" id="admission">
+    <div class="m-sec-in">
+
+      <div class="m-sec-head reveal">
+        <span class="m-tag">Admission</span>
+        <h2 class="m-h2">Dossier & <em>dates</em></h2>
+        <p class="m-lead">Les informations ci-dessous suivent les pages officielles ITU.</p>
+      </div>
+
+      <div class="m-two">
+
+        <div class="m-box reveal rd1">
+          <h3 class="m-box-ttl"><i class="fa-solid fa-calendar-days"></i> Dates à retenir</h3>
+          <div class="m-row">
+            <div class="m-mini">M1</div>
+            <div class="m-txt">Rentrée : <strong>Novembre</strong> (selon la page “Dates à retenir”).</div>
+          </div>
+          <div class="m-row">
+            <div class="m-mini">M2</div>
+            <div class="m-txt">Rentrée : <strong>Octobre</strong> (selon la page “Dates à retenir”).</div>
+          </div>
+          <div class="m-row">
+            <div class="m-mini">MBDS</div>
+            <div class="m-txt">Clôture dépôt : <strong>Septembre</strong> ; Rentrée : <strong>Octobre</strong>.</div>
+          </div>
+        </div>
+
+        <div class="m-box reveal rd2">
+          <h3 class="m-box-ttl"><i class="fa-solid fa-folder-open"></i> Dossier à fournir</h3>
+
+          <details class="m-det" open>
+            <summary>M1 — pièces demandées</summary>
+            <ul>
+              <li>Formulaire dépôt dossier</li>
+              <li>Bulletin de naissance / photocopie CIN</li>
+              <li>Certificat de résidence (&lt; 3 mois)</li>
+              <li>Attestation Licence + relevés L1+L2+L3</li>
+              <li>3 photos d’identité</li>
+              <li>Chemise cartonnée jaune</li>
+              <li>Droit de dépôt : 15 000 Ar</li>
+            </ul>
+          </details>
+
+          <details class="m-det">
+            <summary>M2 — pièces demandées</summary>
+            <ul>
+              <li>Dossier d’inscription</li>
+              <li>CV couleur avec photo</li>
+              <li>3 photos d’identité</li>
+              <li>Diplômes (Licence + Bacc) certifiés</li>
+              <li>Notes certifiées (M1 / Licence / Bacc)</li>
+              <li>CIN en couleur</li>
+              <li>Copie intégrale en français + certificat de résidence en français</li>
+              <li>Fiche de paie (travailleurs)</li>
+              <li>Chemise cartonnée rose</li>
+              <li>Clé USB / CD avec scans</li>
+              <li>Droit de dépôt : 15 000 Ar</li>
+            </ul>
+          </details>
+
+          <div class="m-links">
+            <a class="btn-m-g" href="https://www.ituniversity-mg.com/page/dossier-a-fournir/" target="_blank" rel="noopener">Voir la page dossier →</a>
+            <a class="btn-m-p" href="https://www.ituniversity-mg.com/page/wp-content/uploads/2018/10/FORMULAIRE-DE-RENSEIGNEMENT-MASTER.pdf" target="_blank" rel="noopener">Télécharger formulaire Master →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="m-note reveal rd3" id="contact">
+        <div class="m-note-ico"><i class="fa-solid fa-circle-info"></i></div>
+        <div class="m-note-txt">
+          Pour confirmer votre choix et les modalités à jour, contactez IT University :
+          <strong>034 05 300 32</strong> / <strong>033 15 300 40</strong> / <strong>032 05 300 40</strong> —
+          <strong>ituniversity@moov.mg</strong>
+        </div>
+        <a class="btn-m-p" href="contact.html">Contact Us →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="m-cta">
+    <div class="m-cta-in reveal">
+      <h2>Prêt à candidater en <span>Master</span> ?</h2>
+      <p>Préparez votre dossier et prenez contact avec l’équipe ITU.</p>
+      <div class="m-cta-btns">
+        <a class="btn-m-p" href="https://www.ituniversity-mg.com/page/master-mbds-nice/" target="_blank" rel="noopener">MBDS (page officielle) →</a>
+        <a class="btn-m-g" href="https://www.ituniversity-mg.com/page/wp-content/uploads/2021/09/Plaquette_BIHAR_estia_fr.pdf" target="_blank" rel="noopener">BIHAR (plaquette) →</a>
+        <a class="btn-m-g" href="https://www.ituniversity-mg.com/page/?dslc_downloads=formulaire-nice" target="_blank" rel="noopener">Formulaire Nice →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER (inchangé) -->
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="assets/icons/logo.png" alt="ITU Logo">
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="#">Map & Directions</a>
+    <a href="contact.html">Contact Info</a>
+    <a href="about.html">About ITU</a>
+  </div>
+  <p class="copyright">Copyright 2025 – Novaria</p>
+</footer>
+
+<script>
+/* ── Mobile menu ── */
+document.querySelector('.menu-toggle')
+  .addEventListener('click', () => document.querySelector('.nav').classList.toggle('active'));
+
+/* ── Dark / Light mode ── */
+const themeBtn = document.getElementById('theme-toggle');
+const iconSun  = document.getElementById('icon-sun');
+const iconMoon = document.getElementById('icon-moon');
+
+function applyTheme(t) {
+  if (t === 'dark') {
+    document.body.classList.add('dark-mode');
+    iconSun.style.display  = 'none';
+    iconMoon.style.display = 'block';
+  } else {
+    document.body.classList.remove('dark-mode');
+    iconSun.style.display  = 'block';
+    iconMoon.style.display = 'none';
+  }
+}
+applyTheme(localStorage.getItem('theme') ||
+  (window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'));
+
+themeBtn.addEventListener('click', () => {
+  const dark = document.body.classList.contains('dark-mode');
+  applyTheme(dark ? 'light' : 'dark');
+  localStorage.setItem('theme', dark ? 'light' : 'dark');
+});
+
+/* ── Scroll Reveal ── */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+/* ── Smooth scroll ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior:'smooth', block:'start' }); }
+  });
+});
+</script>
+
+</body>
+</html>
