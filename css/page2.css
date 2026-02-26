@@ -5,7 +5,19 @@
 .hero {
   background: linear-gradient(135deg, var(--primary-blue) 0%, #1a2a6c 100%);
   color: var(--white);
-  padding: 50px 20px 40px;
+  padding: 50px 0 40px; /* vertical padding only; horizontal handled by .hero-inner */
+}
+
+.hero-inner {
+  max-width: 1400px;
+  margin: 0 auto; /* center container but content inside aligns with padding */
+  padding: 0 20px; /* match header .container horizontal padding */
+  text-align: left; /* hero text aligned like options page */
+}
+
+/* Center the main hero heading and subtitle while keeping container left alignment */
+.hero-inner h1,
+.hero-inner p {
   text-align: center;
 }
 
@@ -87,9 +99,15 @@
 
 /* Main Content */
 .main-content {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 40px 20px;
+  max-width: 1400px; /* same container width as other pages */
+  margin: 0 auto;     /* center container on very large screens */
+  padding: 40px 20px; /* horizontal padding aligns with header */
+}
+
+@media (max-width: 768px) {
+  .hero-inner { padding: 0 12px; text-align: center; }
+  .main-content { padding: 24px 12px; }
+  .cards-grid { grid-template-columns: 1fr; }
 }
 
 /* Content Section */

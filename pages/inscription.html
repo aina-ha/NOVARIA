@@ -17,7 +17,7 @@
       <img src="../assets/icons/logo.png" alt="ITU Logo">
     </div>
     <nav class="nav">
-      <a href="../index.html">Home</a>
+      <a href="./../index.html">Home</a>
       <a href="option.html">Licence</a>
       <a href="#">Master</a>
       <a href="campus-life.html">Campus Life</a>
@@ -36,25 +36,27 @@
 
 <!-- Section hero avec les étapes de navigation -->
 <section class="hero reveal">
-  <h1>Comment S'inscrire ?</h1>
-  <p>Tout ce que vous devez savoir pour rejoindre IT University</p>
-  
-  <!-- Les 3 étapes cliquables -->
-  <div class="steps-indicator">
-    <a href="#dossier" class="step active">
-      <span class="step-dot"><i class="fa-solid fa-folder" aria-hidden="true"></i></span>
-      <span class="step-label">Dossier</span>
-    </a>
-    <div class="step-line"></div>
-    <a href="#date" class="step">
-      <span class="step-dot"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
-      <span class="step-label">Date</span>
-    </a>
-    <div class="step-line"></div>
-    <a href="#options" class="step">
-      <span class="step-dot"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
-      <span class="step-label">Options</span>
-    </a>
+  <div class="hero-inner">
+    <h1>Comment S'inscrire ?</h1>
+    <p>Tout ce que vous devez savoir pour rejoindre IT University</p>
+
+    <!-- Les 3 étapes cliquables -->
+    <div class="steps-indicator">
+      <a href="#dossier" class="step active">
+        <span class="step-dot"><i class="fa-solid fa-folder" aria-hidden="true"></i></span>
+        <span class="step-label">Dossier</span>
+      </a>
+      <div class="step-line"></div>
+      <a href="#date" class="step">
+        <span class="step-dot"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
+        <span class="step-label">Date</span>
+      </a>
+      <div class="step-line"></div>
+      <a href="#options" class="step">
+        <span class="step-dot"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+        <span class="step-label">Options</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -362,6 +364,19 @@
       localStorage.setItem('theme', 'dark');
     }
   });
+
+  // Ajuste dynamique du padding-top du body pour compenser le header fixe
+  (function(){
+    const headerEl = document.querySelector('.header');
+    function adjustBodyPadding(){
+      if (!headerEl) return;
+      const h = headerEl.offsetHeight + 'px';
+      document.body.style.paddingTop = h;
+      document.documentElement.style.setProperty('--header-h', h);
+    }
+    adjustBodyPadding();
+    window.addEventListener('resize', adjustBodyPadding);
+  })();
 
   // Smooth scroll for steps
   document.querySelectorAll('.step').forEach(step => {
