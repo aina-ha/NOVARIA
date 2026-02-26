@@ -3,11 +3,10 @@
    Dépend de style.css (--primary-blue, --accent-green…)
 ===================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
-
 :root {
-  --font-display : 'Syne', Arial, sans-serif;
-  --font-body    : 'DM Sans', Arial, sans-serif;
+  /* Use global typography variables: titles -> --font-title, content -> --font-body */
+  --font-display : var(--font-title);
+  --font-body    : var(--font-body);
   --blue-deep    : #1a2370;
   --blue-mid     : #3a52c8;
   --card-bg      : #ffffff;
@@ -136,7 +135,13 @@ body { font-family: var(--font-body); }
 /* contenu texte du slide */
 .cl-slide-content {
   position: relative; z-index: 2;
-  max-width: 760px;
+  /* Match the options hero inner so hero text aligns with header/logo */
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px 56px;
+  text-align: left;
+  font-family: var(--font-body);
 }
 
 .cl-slide-badge {
@@ -153,14 +158,15 @@ body { font-family: var(--font-body); }
 
 .cl-slide-title {
   font-family: var(--font-display);
-  font-size: clamp(1.4rem, 4.0vw, 2.6rem);
-  font-weight: 800;
-  letter-spacing: -.03em;
+  font-size: var(--hero-title-size);
+  font-weight: 700;
+  letter-spacing: -.02em;
   color: #fff;
-  line-height: 1.08;
+  line-height: var(--hero-title-line-height);
   margin-bottom: 10px;
   animation: slideUp .7s .2s both;
   text-shadow: 0 10px 30px rgba(2,6,23,0.55);
+  max-width: var(--hero-title-max-width);
 }
 .cl-slide-title span { color: var(--accent-green); }
 
