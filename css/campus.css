@@ -179,6 +179,27 @@ body { font-family: var(--font-body); }
   text-shadow: 0 6px 18px rgba(2,6,23,0.45);
 }
 
+/* Ensure secondary CTA is readable on hero images in light mode */
+.cl-hero .btn-secondary,
+.cl-slide-content .btn-secondary {
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+  border-color: rgba(255,255,255,0.18);
+}
+.cl-hero .btn-secondary:hover,
+.cl-slide-content .btn-secondary:hover {
+  background: #ffffff;
+  color: var(--primary-blue);
+  border-color: #ffffff;
+}
+/* Preserve dark-mode variables */
+body.dark-mode .cl-hero .btn-secondary,
+body.dark-mode .cl-slide-content .btn-secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-text);
+  border-color: var(--btn-secondary-border);
+}
+
 @keyframes slideUp {
   from { opacity:0; transform:translateY(28px); }
   to   { opacity:1; transform:translateY(0); }
