@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À Propos & Contact – IT University | Enseignement Supérieur LMD, Antananarivo</title>
+  <meta name="description" content="IT University, établissement d'enseignement supérieur privé spécialisé en informatique depuis 2011. Diplômes LMD habilités, partenariats Université Côte d'Azur & ESTIA. Campus Andoharanofotsy, Antananarivo.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/about.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     HEADER  (fourni — inchangé)
+═══════════════════════════════════════ -->
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <img src="../assets/icons/logo.png" alt="ITU Logo"
+           onerror="this.outerHTML='<span style=\'font-family:Syne,sans-serif;font-size:1.2rem;font-weight:800;color:#fff\'>IT<span style=\'color:#A6CE39\'>U</span></span>'">
+    </div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Licence</a>
+      <a href="#">Master</a>
+      <a href="#">Campus Life</a>
+      <a href="#">Simulation</a>
+      <a href="#contact" class="active">Contact Us</a>
+    </nav>
+    <div class="right-actions">
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Basculer thème">
+        <i id="icon-sun"  class="fa-solid fa-sun"  aria-hidden="true"></i>
+        <i id="icon-moon" class="fa-solid fa-moon" aria-hidden="true" style="display:none;"></i>
+      </button>
+      <div class="menu-toggle">☰</div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       F.  CONTACT — placé en premier par réorganisation
+  ═════════════════════════════════════════════════════════ -->
+ 
+
+  <section class="ac-contact" id="contact">
+    <div class="ac-contact-in">
+
+      <!-- ── Colonne info ── -->
+      <div class="reveal">
+        <span class="ac-tag">Contact</span>
+        <h2 class="ac-h2">Parlons de votre<br><em>avenir numérique</em></h2>
+        <p class="ac-lead">Notre équipe répond à toutes vos questions sur les admissions, les formations et les partenariats.</p>
+
+        <div class="ac-info-cards">
+
+          <div class="ac-info-card">
+            <div class="ac-info-ico"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+            <div>
+              <div class="ac-info-lbl">Adresse</div>
+              <div class="ac-info-val">
+                Andoharanofotsy, Antananarivo<br>Madagascar, 101
+              </div>
+            </div>
+          </div>
+
+          <div class="ac-info-card">
+            <div class="ac-info-ico"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <div class="ac-info-lbl">Téléphone</div>
+              <div class="ac-info-val">
+                <a href="tel:+261340530032">034 05 300 32</a><br>
+                <a href="tel:+261331530040">033 15 300 40</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ac-info-card">
+            <div class="ac-info-ico"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <div class="ac-info-lbl">Email</div>
+              <div class="ac-info-val">
+                <a href="mailto:contact@ituniversity.mg">contact@ituniversity.mg</a><br>
+                <a href="mailto:admissions@ituniversity.mg">admissions@ituniversity.mg</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ac-info-card">
+            <div class="ac-info-ico"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+            <div>
+              <div class="ac-info-lbl">Réseaux sociaux</div>
+              <div class="ac-info-val">
+                <a href="#">Facebook – IT University Madagascar</a><br>
+                <a href="#">LinkedIn – IT University</a>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /ac-info-cards -->
+
+        <!-- Horaires -->
+        <div class="ac-hours reveal rd2">
+          <div class="ac-hours-ttl">Horaires d'accueil</div>
+          <div class="ac-hr-row open">
+            <span>Lundi – Vendredi</span><span>07h30 – 17h30</span>
+          </div>
+          <div class="ac-hr-row open">
+            <span>Samedi</span><span>08h00 – 12h00</span>
+          </div>
+          <div class="ac-hr-row closed">
+            <span>Dimanche &amp; Jours fériés</span><span>Fermé</span>
+          </div>
+        </div>
+
+      </div><!-- /info col -->
+
+      <!-- ── Colonne formulaire ── -->
+      <div class="reveal rd2">
+        <div class="ac-form-card">
+          <h3 class="ac-form-ttl">Envoyez-nous un message</h3>
+          <p class="ac-form-sub">Réponse garantie sous 24 heures ouvrables.</p>
+
+          <form class="ac-form" id="acForm" novalidate>
+
+            <div class="ac-frow">
+              <div class="ac-fld">
+                <label class="ac-flbl" for="ac-prenom">Prénom</label>
+                <input class="ac-inp" type="text" id="ac-prenom" name="prenom" placeholder="Votre prénom" required>
+              </div>
+              <div class="ac-fld">
+                <label class="ac-flbl" for="ac-nom">Nom</label>
+                <input class="ac-inp" type="text" id="ac-nom" name="nom" placeholder="Votre nom" required>
+              </div>
+            </div>
+
+            <div class="ac-fld">
+              <label class="ac-flbl" for="ac-email">Email</label>
+              <input class="ac-inp" type="email" id="ac-email" name="email" placeholder="exemple@mail.com" required>
+            </div>
+
+            <div class="ac-fld">
+              <label class="ac-flbl" for="ac-tel">Téléphone</label>
+              <input class="ac-inp" type="tel" id="ac-tel" name="tel" placeholder="034 XX XXX XX">
+            </div>
+
+            <div class="ac-fld">
+              <label class="ac-flbl" for="ac-sujet">Sujet</label>
+              <div class="ac-sel-wrap">
+                <select class="ac-sel" id="ac-sujet" name="sujet" required>
+                  <option value="" disabled selected>Choisissez un sujet…</option>
+                  <option value="admission">Admission &amp; Inscriptions</option>
+                  <option value="licence">Informations Licence</option>
+                  <option value="master">Informations Master</option>
+                  <option value="stage">Partenariat / Stage</option>
+                  <option value="visite">Visite du campus</option>
+                  <option value="autre">Autre demande</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="ac-fld">
+              <label class="ac-flbl" for="ac-msg">Message</label>
+              <textarea class="ac-ta" id="ac-msg" name="message" placeholder="Décrivez votre demande…" required></textarea>
+            </div>
+
+            <button type="submit" class="ac-submit">Envoyer le message →</button>
+
+          </form>
+
+          <!-- Succès -->
+          <div class="ac-success" id="acSuccess">
+            <div class="ac-success-ico"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+            <p class="ac-success-txt">Message envoyé avec succès !<br>Nous vous répondrons sous 24h.</p>
+          </div>
+
+        </div>
+      </div><!-- /form col -->
+
+    </div>
+  </section>
+
+
+  <!-- removed duplicated hero (kept the first instance directly after header) -->
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       B.  QUI SOMMES-NOUS — texte + image
+  ═════════════════════════════════════════════════════════ -->
+  <section class="ac-about">
+    <div class="ac-about-in">
+
+      <!-- Texte gauche -->
+      <div class="ac-about-text reveal">
+        <span class="ac-tag">Qui sommes-nous</span>
+        <h2 class="ac-h2">Un établissement pensé<br>pour <em>l'industrie</em></h2>
+
+        <p class="ac-lead">
+          IT University a été créée en 2011 pour répondre aux besoins croissants
+          du secteur professionnel malgache et international en matière de
+          nouvelles technologies.
+        </p>
+
+        <p>
+          IT University adopte le <strong>système LMD</strong> et offre une formation
+          de <strong>3 ans après le BAC</strong>, dans cinq modules spécialisés allant
+          du développement d'applications au marketing digital. Tous nos diplômes sont
+          habilités par le Ministère de l'Enseignement Supérieur de Madagascar.
+        </p>
+
+        <p>
+          Après ce programme, tous les sortants d'IT University seront <strong>immédiatement
+          opérationnels</strong>. IT University met surtout en exergue la <strong>base
+          mathématique</strong> dans son programme, afin de permettre aux étudiants
+          d'avoir un bon niveau de raisonnement et de continuer leurs études en
+          <strong>Master et en Doctorat</strong>.
+        </p>
+
+          <div class="ac-hls">
+            <div class="ac-hl">
+              <div class="ac-hl-ico"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+              <span>Diplômes habilités par l'Enseignement Supérieur – conformes au système international LMD (Licence–Master–Doctorat).</span>
+            </div>
+            <div class="ac-hl">
+              <div class="ac-hl-ico"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+              <span>Un ordinateur haute performance prêté à chaque étudiant pour toute la durée de la formation — aucun frais supplémentaire.</span>
+            </div>
+            <div class="ac-hl">
+              <div class="ac-hl-ico"><i class="fa-solid fa-earth-africa" aria-hidden="true"></i></div>
+              <span>Master 2 en partenariat avec l'Université Côte d'Azur (MBDS) et l'ESTIA-BIHAR — double dimension franco-malgache.</span>
+            </div>
+            <div class="ac-hl">
+              <div class="ac-hl-ico"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+              <span>Réseau de 40+ entreprises partenaires : stages, Hackathons, Journée des Métiers, Smatching.</span>
+            </div>
+          </div>
+
+        <a href="#diplomes" class="btn-ac-p">Voir nos diplômes →</a>
+      </div>
+
+      <!-- Image droite -->
+      <div class="ac-about-img reveal rd2">
+        <img src="../assets/images/itu.png"
+             alt="Laboratoire informatique — étudiants en travaux pratiques, IT University">
+        <div class="ac-img-badge">
+          <i class="fa-solid fa-school" aria-hidden="true"></i>
+          <div class="ac-img-badge-txt">
+            <strong>Campus Andoharanofotsy</strong>
+            <em>Antananarivo, Madagascar</em>
+          </div>
+        </div>
+        <div class="ac-img-counter">
+          <strong>13+</strong>
+          <span>ans d'expérience</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       E.  TIMELINE — Notre histoire
+  ═════════════════════════════════════════════════════════ -->
+  <section class="ac-tl">
+    <div class="ac-tl-in">
+
+      <div class="ac-tl-head reveal">
+        <span class="ac-tag">Notre parcours</span>
+        <h2 class="ac-h2">L'histoire d'<em>IT University</em></h2>
+        <p class="ac-lead" style="margin:0 auto;">De sa création en 2011 à ses partenariats internationaux — les grandes étapes qui ont forgé l'ITU d'aujourd'hui.</p>
+      </div>
+
+      <div class="ac-tl-track">
+
+        <div class="ac-tl-item reveal rd1">
+          <div class="ac-tl-dot"></div>
+          <div class="ac-tl-year">2011</div>
+          <h3 class="ac-tl-title">Fondation d'IT University</h3>
+          <p class="ac-tl-desc">Création de l'établissement à Antananarivo pour répondre aux besoins du secteur professionnel malgache en nouvelles technologies.</p>
+        </div>
+
+        <div class="ac-tl-item reveal rd2">
+          <div class="ac-tl-dot"></div>
+          <div class="ac-tl-year">2013</div>
+          <h3 class="ac-tl-title">Habilitation officielle — Ministère de l'Enseignement Supérieur</h3>
+          <p class="ac-tl-desc">Obtention de l'habilitation : les diplômes ITU sont reconnus dans le système LMD national et ouvrent la voie aux masters et doctorats.</p>
+        </div>
+
+        <div class="ac-tl-item reveal rd3">
+          <div class="ac-tl-dot"></div>
+          <div class="ac-tl-year">2016</div>
+          <h3 class="ac-tl-title">Partenariat Université Côte d'Azur – MBDS</h3>
+          <p class="ac-tl-desc">Lancement du Master 2 en partenariat avec l'Université Côte d'Azur, programme MBDS — première ouverture internationale d'ITU.</p>
+        </div>
+
+        <div class="ac-tl-item reveal rd4">
+          <div class="ac-tl-dot"></div>
+          <div class="ac-tl-year">2019</div>
+          <h3 class="ac-tl-title">Partenariat ESTIA – BIHAR</h3>
+          <p class="ac-tl-desc">Second accord international avec l'École d'ingénieurs ESTIA-BIHAR (Bidart, France) — renforçant la dimension ingénierie et recherche du Master.</p>
+        </div>
+
+        <div class="ac-tl-item reveal rd5">
+          <div class="ac-tl-dot"></div>
+          <div class="ac-tl-year">2024</div>
+          <h3 class="ac-tl-title">Nouvelle promotion — 5 parcours spécialisés</h3>
+          <p class="ac-tl-desc">Rentrée Octobre 2024 : Développement, Web &amp; Design, Réseaux &amp; BDD, Design &amp; Communication, Digital Marketing. 150 places disponibles.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       D.  POURQUOI ITU — 6 cartes valeurs
+  ═════════════════════════════════════════════════════════ -->
+  <section class="ac-why">
+    <div class="ac-why-in">
+
+      <div class="ac-why-head reveal">
+        <span class="ac-tag">Pourquoi choisir ITU</span>
+        <h2 class="ac-h2">Ce qui nous <em>distingue</em></h2>
+        <p class="ac-lead" style="margin:0 auto;">
+          Six raisons qui font d'IT University le choix d'excellence
+          pour une carrière numérique à Madagascar et au-delà.
+        </p>
+      </div>
+
+      <div class="ac-why-grid">
+
+        <div class="ac-why-card reveal rd1">
+          <div class="ac-why-ico"><i class="fa-solid fa-laptop" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">1 PC par étudiant</h4>
+          <p class="ac-why-desc">Chaque étudiant dispose de son propre ordinateur haute performance prêté pour toute la durée de sa formation, sans frais supplémentaires.</p>
+        </div>
+
+        <div class="ac-why-card reveal rd2">
+          <div class="ac-why-ico"><i class="fa-solid fa-ruler" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">Base mathématique solide</h4>
+          <p class="ac-why-desc">Un programme renforcé en maths pour développer le raisonnement logique et ouvrir la voie vers le Master et le Doctorat.</p>
+        </div>
+
+        <div class="ac-why-card reveal rd3">
+          <div class="ac-why-ico"><i class="fa-solid fa-earth-africa" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">Partenariats internationaux</h4>
+          <p class="ac-why-desc">Master 2 en partenariat avec l'Université Côte d'Azur (MBDS) et l'ESTIA-BIHAR — reconnaissance franco-malgache.</p>
+        </div>
+
+        <div class="ac-why-card reveal rd1">
+          <div class="ac-why-ico"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">Opérationnel dès la sortie</h4>
+          <p class="ac-why-desc">Projets pratiques, stages et hackathons garantissent que chaque diplômé est prêt à intégrer une entreprise immédiatement.</p>
+        </div>
+
+        <div class="ac-why-card reveal rd2">
+          <div class="ac-why-ico"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">Diplômes habilités LMD</h4>
+          <p class="ac-why-desc">Tous nos diplômes sont habilités par le Ministère de l'Enseignement Supérieur de Madagascar et reconnus dans le système LMD international.</p>
+        </div>
+
+        <div class="ac-why-card reveal rd3">
+          <div class="ac-why-ico"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+          <h4 class="ac-why-title">Réseau professionnel actif</h4>
+          <p class="ac-why-desc">Hackathon, Journée des Métiers, Smatching — 40+ entreprises partenaires connectent nos étudiants aux opportunités de carrière.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       G.  GOOGLE MAPS — Campus Andoharanofotsy
+  ═════════════════════════════════════════════════════════ -->
+  <section class="ac-map">
+
+    <div class="ac-map-bar reveal">
+      <div>
+        <span class="ac-tag">Nous trouver</span>
+        <h2 class="ac-h2">Campus <em>Andoharanofotsy</em></h2>
+        <p class="ac-lead">Antananarivo 101, Madagascar</p>
+      </div>
+      <a href="https://maps.google.com/?q=Andoharanofotsy+Antananarivo+Madagascar"
+         target="_blank" rel="noopener noreferrer" class="btn-ac-p">
+        Itinéraire Google Maps →
+      </a>
+    </div>
+
+    <div class="ac-map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.45!2d47.4980!3d-18.9580!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f07e5b7fa011ef%3A0x4c10f48a9b0a6e7a!2sAndoharanofotsy%2C%20Antananarivo%2C%20Madagascar!5e0!3m2!1sfr!2smg!4v1711000000000"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="IT University — Andoharanofotsy, Antananarivo, Madagascar">
+      </iframe>
+      <a href="https://maps.google.com/?q=Andoharanofotsy+Antananarivo+Madagascar"
+         target="_blank" rel="noopener noreferrer" class="ac-map-cta">
+        <span>📍 Ouvrir dans Google Maps</span>
+      </a>
+    </div>
+
+    <div class="ac-map-foot">
+      <div class="ac-map-addr"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <strong>IT University</strong> — Andoharanofotsy, Antananarivo 101, Madagascar</div>
+      <div class="ac-map-addr"><i class="fa-solid fa-phone" aria-hidden="true"></i> <strong>034 05 300 32</strong></div>
+      <div class="ac-map-addr"><i class="fa-solid fa-envelope" aria-hidden="true"></i> <strong>contact@ituniversity.mg</strong></div>
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- ═══════════════════════════════════════
+     FOOTER  (fourni — inchangé)
+═══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="../assets/icons/logo.png" alt="ITU Logo"
+         onerror="this.outerHTML='<span style=\'font-family:Syne,sans-serif;font-size:1.2rem;font-weight:800;color:#fff\'>IT<span style=\'color:#A6CE39\'>U</span></span>'">
+  </div>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Map &amp; Directions</a>
+    <a href="#contact">Contact Info</a>
+    <a href="#">About ITU</a>
+  </div>
+  <p class="copyright">Copyright 2025 – Novaria</p>
+</footer>
+
+
+<script>
+/* ── Mobile menu ── */
+document.querySelector('.menu-toggle')
+  .addEventListener('click', () => document.querySelector('.nav').classList.toggle('active'));
+
+/* ── Dark / Light mode ── */
+const themeBtn = document.getElementById('theme-toggle');
+const iconSun  = document.getElementById('icon-sun');
+const iconMoon = document.getElementById('icon-moon');
+
+function applyTheme(t) {
+  if (t === 'dark') {
+    document.body.classList.add('dark-mode');
+    iconSun.style.display  = 'none';
+    iconMoon.style.display = 'block';
+  } else {
+    document.body.classList.remove('dark-mode');
+    iconSun.style.display  = 'block';
+    iconMoon.style.display = 'none';
+  }
+}
+applyTheme(localStorage.getItem('theme') ||
+  (window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'));
+
+themeBtn.addEventListener('click', () => {
+  const dark = document.body.classList.contains('dark-mode');
+  applyTheme(dark ? 'light' : 'dark');
+  localStorage.setItem('theme', dark ? 'light' : 'dark');
+});
+
+/* ── Scroll Reveal ── */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -36px 0px' });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+/* ── Formulaire (simulation) ── */
+document.getElementById('acForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const btn = this.querySelector('.ac-submit');
+  btn.textContent = 'Envoi en cours…';
+  btn.disabled = true;
+  setTimeout(() => {
+    this.style.display = 'none';
+    document.getElementById('acSuccess').classList.add('show');
+  }, 1200);
+});
+
+/* ── Smooth scroll ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior:'smooth', block:'start' }); }
+  });
+});
+</script>
+</body>
+</html>
