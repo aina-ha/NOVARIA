@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comment S'inscrire - ITUniversity</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/page2.css">
+</head>
+<body>
+
+<!-- HEADER (unchanged) -->
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <img src="../assets/icons/logo.png" alt="ITU Logo">
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="#">Licence</a>
+      <a href="#">Master</a>
+      <a href="#">Campus Life</a>
+      <a href="#">Simulation</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <div class="right-actions">
+      <button id="theme-toggle" class="theme-toggle">
+        <i id="icon-sun" class="fa-solid fa-sun" aria-hidden="true"></i>
+        <i id="icon-moon" class="fa-solid fa-moon" aria-hidden="true" style="display:none;"></i>
+      </button>
+      <div class="menu-toggle">☰</div>
+    </div>
+  </div>
+</header>
+
+<!-- Section hero avec les étapes de navigation -->
+<section class="hero reveal">
+  <h1>Comment S'inscrire ?</h1>
+  <p>Tout ce que vous devez savoir pour rejoindre IT University</p>
+  
+  <!-- Les 3 étapes cliquables -->
+  <div class="steps-indicator">
+    <a href="#dossier" class="step active">
+      <span class="step-dot"><i class="fa-solid fa-folder" aria-hidden="true"></i></span>
+      <span class="step-label">Dossier</span>
+    </a>
+    <div class="step-line"></div>
+    <a href="#date" class="step">
+      <span class="step-dot"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
+      <span class="step-label">Date</span>
+    </a>
+    <div class="step-line"></div>
+    <a href="#options" class="step">
+      <span class="step-dot"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+      <span class="step-label">Options</span>
+    </a>
+  </div>
+</section>
+
+<!-- Contenu principal de la page -->
+<main class="main-content">
+
+  <!--  SECTION 1: DOSSIER À FOURNIR  -->
+  <section class="content-section" id="dossier">
+    <div class="section-header">
+      <span class="section-icon"><i class="fa-solid fa-folder" aria-hidden="true"></i></span>
+      <h2>Dossier à fournir</h2>
+    </div>
+    
+    <!-- Grille de 6 cartes pour les infos dossier -->
+    <div class="cards-grid">
+      <!-- Carte comment étudier -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+        <h3>Comment étudier ?</h3>
+        <p>Sélection de dossier</p>
+        <div class="card-details">
+          <strong>Bacc scientifique/technique :</strong>
+          <span class="tag green">Développement</span>
+          <span class="tag green">Web et Design</span>
+          <span class="tag green">Réseaux et base de données</span>
+        </div>
+      </div>
+      
+      <!-- Carte baccs acceptés -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-book" aria-hidden="true"></i></div>
+        <h3>Toutes les séries</h3>
+        <p>Baccs acceptés</p>
+        <div class="card-details">
+          <span class="tag blue">Design et Commumication Digital</span>
+          <span class="tag blue">Content & Marketing</span>
+        </div>
+      </div>
+      
+      <!-- Carte formulaire en ligne -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
+        <h3>Formulaire</h3>
+        <p><a href="#" class="doc-link">Dépôt de dossier en ligne</a></p>
+      </div>
+      
+      <!-- Carte pièces d'identité -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-id-card" aria-hidden="true"></i></div>
+        <h3>Pièces d'identité</h3>
+        <p>Bulletin de naissance ou CIN + Certificat de résidence</p>
+      </div>
+      
+      <!-- Carte relevé de notes -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-chart-bar" aria-hidden="true"></i></div>
+        <h3>Relevé de notes</h3>
+        <p>Bacc ou preuve de réussite + Notes terminales</p>
+      </div>
+      
+      <!-- Carte autres documents -->
+      <div class="info-card">
+        <div class="card-icon"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></div>
+        <h3>Autres documents</h3>
+        <p>Lettre de motivation, 1 photo, Chemise cartonnée</p>
+      </div>
+    </div>
+    
+    <!-- Badges info et prix -->
+    <div class="info-row">
+      <div class="info-badge info">
+        <i class="fa-solid fa-thumbtack" aria-hidden="true"></i> Vous pouvez déposer sans attendre les résultats du Bacc
+      </div>
+      <div class="price-badge">
+        <i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> Frais de dossier : <strong>15 000 Ar</strong>
+      </div>
+    </div>
+  </section>
+
+  <!--  SECTION 2: DATE  -->
+  <section class="content-section" id="date">
+    <div class="section-header">
+      <span class="section-icon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
+      <h2>Date</h2>
+    </div>
+    
+    <!-- Style timeline avec les branches -->
+    <div class="branch-container">
+      <!-- Branche date limite dépôt -->
+      <div class="branch-item">
+        <div class="branch-dot"></div>
+        <div class="branch-line"></div>
+        <div class="branch-card">
+          <h4><i class="fa-solid fa-clock" aria-hidden="true"></i> Date limite de dépôt</h4>
+          <div class="date-row">
+            <div class="date-box green">
+              <span class="date-num">23</span>
+              <span class="date-month">Sept</span>
+              <span class="date-time">12h</span>
+            </div>
+            <div class="date-info">
+              <p>Développement</p>
+              <p>Web et Design</p>
+              <p>Réseaux et BD</p>
+            </div>
+          </div>
+          <div class="date-row">
+            <div class="date-box blue">
+              <span class="date-num">26</span>
+              <span class="date-month">Sept</span>
+              <span class="date-time">12h</span>
+            </div>
+            <div class="date-info">
+              <p>Design et Comm. Digital</p>
+              <p>Content & Marketing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Branche liste des admis -->
+      <div class="branch-item">
+        <div class="branch-dot"></div>
+        <div class="branch-line"></div>
+        <div class="branch-card">
+          <h4><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Liste des admis</h4>
+          <p class="branch-text">Disponible sur ce site et au campus Andoharanofotsy</p>
+          <div class="date-row">
+            <div class="date-box green">
+              <span class="date-num">24</span>
+              <span class="date-month">Sept</span>
+              <span class="date-time">12h</span>
+            </div>
+            <div class="date-info">
+              <p>Dev, Web, Réseaux</p>
+            </div>
+          </div>
+          <div class="date-row">
+            <div class="date-box blue">
+              <span class="date-num">27</span>
+              <span class="date-month">Sept</span>
+              <span class="date-time">12h</span>
+            </div>
+            <div class="date-info">
+              <p>Design, Marketing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Branche bon à savoir -->
+      <div class="branch-item">
+        <div class="branch-dot"></div>
+        <div class="branch-card">
+          <h4><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Bon à savoir</h4>
+          <p class="branch-text">Pas de restriction sur l'année d'obtention du Bacc</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  SECTION 3: OPTIONS  -->
+  <section class="content-section" id="options">
+    <div class="section-header">
+      <span class="section-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+      <h2>Options</h2>
+    </div>
+    
+    <!-- Box mise en avant pour la rentrée -->
+    <div class="highlight-box">
+      <div class="highlight-icon"><i class="fa-solid fa-rocket" aria-hidden="true"></i></div>
+      <div class="highlight-content">
+        <span class="highlight-label">Rentrée académique</span>
+        <span class="highlight-date">Mercredi 09 Octobre 2024</span>
+      </div>
+    </div>
+    
+    <div class="cards-grid two-cols">
+      <!-- Carte options techniques (vert) -->
+      <div class="info-card highlight-green">
+        <h4>Options Techniques</h4>
+        <ul class="option-list">
+          <li><i class="fa-solid fa-desktop" aria-hidden="true"></i> Développement</li>
+          <li><i class="fa-solid fa-palette" aria-hidden="true"></i> Web et Design</li>
+          <li><i class="fa-solid fa-globe" aria-hidden="true"></i> Réseaux et base de données</li>
+        </ul>
+      </div>
+      
+      <!-- Carte options créatives (bleu) -->
+      <div class="info-card highlight-blue">
+        <h4>Options Créatives</h4>
+        <ul class="option-list">
+          <li><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Design et communication digital</li>
+          <li><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Content management et digital marketing</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Box mise en avant pour les détails -->
+    <div class="highlight-box secondary">
+      <div class="highlight-icon"><i class="fa-solid fa-clipboard" aria-hidden="true"></i></div>
+      <div class="highlight-content">
+        <span class="highlight-label">Détails</span>
+        <span class="highlight-sub">Diplômes, Horaires, Localisation</span>
+      </div>
+    </div>
+    
+    <!-- Grande carte des diplômes -->
+    <div class="info-card full-width">
+      <h4><i class="fa-solid fa-award" aria-hidden="true"></i> Diplômes délivrés (Système LMD - 3 ans)</h4>
+      <div class="diplomas-list">
+        <span class="diploma-tag"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Licence Développement d'applications</span>
+        <span class="diploma-tag"><i class="fa-solid fa-database" aria-hidden="true"></i> Licence Base de données et Réseaux</span>
+        <span class="diploma-tag"><i class="fa-solid fa-paint-brush" aria-hidden="true"></i> Licence Web Intégration et Web designer</span>
+        <span class="diploma-tag"><i class="fa-solid fa-star" aria-hidden="true"></i> Licence Design et communication digital</span>
+        <span class="diploma-tag"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Licence Content management et digital marketing</span>
+      </div>
+      <div class="info-badge master">
+        <i class="fa-solid fa-user-graduate" aria-hidden="true"></i> <strong>Master 2 MBDS</strong> (Nice / ESTIA)
+      </div>
+    </div>
+    
+    <!-- Deux petites cartes horaires et localisation -->
+    <div class="cards-grid two-cols">
+      <div class="info-card">
+        <h4><i class="fa-solid fa-clock" aria-hidden="true"></i> Horaires</h4>
+        <div class="schedule-display">
+          <span class="time">8h</span>
+          <span class="separator"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          <span class="time">17h</span>
+        </div>
+        <p class="small-text">Avec pause midi</p>
+      </div>
+      
+      <div class="info-card">
+        <h4><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Localisation</h4>
+        <p><strong>Andoharanofotsy</strong></p>
+        <p class="small-text">Entre BNI et GALANA</p>
+        <a href="https://maps.app.goo.gl/7LMyT1Mq9JZx8YYg7" target="_blank" class="btn btn-small"><i class="fa-solid fa-map" aria-hidden="true"></i> Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section appel à l'action -->
+  <section class="cta-section">
+    <h2>Prêt à rejoindre ITUniversity ?</h2>
+    <p>Déposez votre dossier dès maintenant</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn btn-white"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Formulaire en ligne</a>
+      <a href="tel:0340530032" class="btn btn-ghost"><i class="fa-solid fa-phone" aria-hidden="true"></i> 034 05 300 32</a>
+    </div>
+    <div class="contact-info">
+      <span><i class="fa-solid fa-envelope" aria-hidden="true"></i> ituniversity@moov.mg</span>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER (unchanged) -->
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="../assets/icons/logo.png" alt="ITU Logo">
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="#">Map & Directions</a>
+    <a href="#">Contact Info</a>
+    <a href="#">About ITU</a>
+  </div>
+  <p class="copyright">Copyright 2025-Novaria</p>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  toggle.addEventListener('click', () => nav.classList.toggle('active'));
+
+  // Theme toggle
+  const themeToggle = document.getElementById('theme-toggle');
+  const body = document.body;
+  const iconSun = document.getElementById('icon-sun');
+  const iconMoon = document.getElementById('icon-moon');
+
+  function applyTheme(theme) {
+    if (theme === 'dark') {
+      body.classList.add('dark-mode');
+      iconSun.style.display = 'none';
+      iconMoon.style.display = 'block';
+    } else {
+      body.classList.remove('dark-mode');
+      iconSun.style.display = 'block';
+      iconMoon.style.display = 'none';
+    }
+  }
+
+  applyTheme(localStorage.getItem('theme') || 'light');
+
+  themeToggle.addEventListener('click', () => {
+    if (body.classList.contains('dark-mode')) {
+      applyTheme('light');
+      localStorage.setItem('theme', 'light');
+    } else {
+      applyTheme('dark');
+      localStorage.setItem('theme', 'dark');
+    }
+  });
+
+  // Smooth scroll for steps
+  document.querySelectorAll('.step').forEach(step => {
+    step.addEventListener('click', (e) => {
+      document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+      step.classList.add('active');
+    });
+  });
+
+  // Reveal on scroll for elements with .reveal
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && reveals.length) {
+    const obs = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(r => obs.observe(r));
+  } else {
+    // Fallback: show all
+    reveals.forEach(r => r.classList.add('visible'));
+  }
+</script>
+
+</body>
+</html>
